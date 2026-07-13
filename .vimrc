@@ -1,5 +1,6 @@
 set nocompatible
-set number 
+set number
+set relativenumber
 set wrap
 set linebreak
 set history=200
