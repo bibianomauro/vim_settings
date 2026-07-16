@@ -1,5 +1,5 @@
 set nocompatible
-set number
+set number 
 set relativenumber
 set wrap
 set linebreak
@@ -20,6 +20,8 @@ set autoindent
 set hlsearch
 set belloff=all
 set backspace=indent,eol,start
+set splitright
+set splitbelow
 
 filetype plugin indent on
 
@@ -38,6 +40,19 @@ nnoremap <c-up> <c-w>-
 nnoremap <c-down> <c-w>+
 nnoremap <c-left> <c-w><
 nnoremap <c-right> <c-w>>
+
+nnoremap <c-f> <c-f>zz
+nnoremap <c-b> <c-b>zz
+nnoremap <c-u> <c-u>zz
+nnoremap <c-d> <c-d>zz
+
+inoremap ( ()<Esc>i
+inoremap [ []<Esc>i
+inoremap { {}<Esc>i
+inoremap " ""<Esc>i
+inoremap ' ''<Esc>i
+
+nnoremap G Gzz
 
 set statusline=
 set statusline+=\ %F\ %m\ %Y\ %r
